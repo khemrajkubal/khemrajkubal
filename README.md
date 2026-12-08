@@ -1,0 +1,23 @@
+# Hi, I'm Khemraj Kubal 👋
+
+**Strategy, Product Management & AI-Driven Builder**  
+Working across **Green Energy (BESS, Solar, EV Charging)**, **IoT / AI Platforms**, and **Digital Product Execution**.
+
+---
+
+### What I Do
+- **Strategy & Commercial Modeling:** Techno-commercial proposals, TCO/IRR financial modeling, vendor evaluation, and executive decision briefs.
+- **Product & Operations Design:** Translating complex technical and field requirements into scalable workflows and customer-facing solutions.
+- **AI-Driven Rapid Prototyping:** Building and shipping web experiences, automation workflows, and analytical tools using modern AI-assisted engineering.
+
+---
+
+### Featured Showcase Projects
+- **[AI-Driven Healthcare Web Experience — Dental Specialist Clinic](https://github.com/khemrajkubal/dr-aalisha-dental-clinic-showcase)**  
+  *AI-assisted UX architecture, React + Tailwind CSS responsive build, WhatsApp booking integration, and local SEO.* *(Case Study — All Rights Reserved)*
+
+---
+
+### Connect
+- **GitHub:** [github.com/khemrajkubal](https://github.com/khemrajkubal)
+- **Email:** khemraj.kubal@ril.com

@@ -13,7 +13,7 @@ Working across **Green Energy (BESS, Solar, EV Charging)**, **IoT / AI Platforms
 ---
 
 ### Featured Showcase Projects
-- **[AI-Driven Healthcare Web Experience — Dental Specialist Clinic](https://github.com/khemrajkubal/dr-aalisha-dental-clinic-showcase)**  
+- **[Toothmasters Dental Clinic Showcase — AI-Driven Healthcare Web Experience](https://github.com/khemrajkubal/toothmasters-dental-clinic-showcase)**  
   *AI-assisted UX architecture, React + Tailwind CSS responsive build, WhatsApp booking integration, and local SEO.* *(Case Study — All Rights Reserved)*
 
 ---
